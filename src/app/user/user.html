@@ -1,0 +1,30 @@
+<div id="users">
+    <!-- <div [hidden]="useSignal">
+         <button (click)="onSelectUser()">
+        <img [src]="imgPath" />
+        <span>{{selectedUser.name}}</span>
+    </button>
+    </div>
+
+    <div [hidden]="!useSignal">
+         <button (click)="onSelectUserSignal()">
+        <img [src]="imgPathSignal()" />
+        <span>{{selectedUserSignal().name}}</span>
+    </button>
+    </div> -->
+    <!-- @for (item of users; track $index) {
+    <button (click)="onSelectUser($index)">
+        <img [src]="'../../assets/users/'+ item.avatar " />
+        <span>{{item.name}}</span>
+    </button>
+   
+        <p>{{content}}</p>
+    
+    } -->
+    <div>
+        <button (click)="onSelectUser()">
+            <img [src]="imagePath" />
+            <span>{{name()}}</span>
+        </button>
+    </div>
+</div>
